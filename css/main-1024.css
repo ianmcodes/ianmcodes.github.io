@@ -1,7 +1,8 @@
 @media (min-width: 1024px) {
   header.header {
     /* background-image: url(/assets/images/banner.jpg); */
-    background-image: url(/assets/images/banner_2026.png);
+    background-color: #0f172a;
+    background-image: url(/assets/images/banner_2026.webp);
     background-size: 100%;
     background-position: 0% 50%;
     min-height: 250px;

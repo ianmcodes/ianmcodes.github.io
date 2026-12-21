@@ -17,3 +17,15 @@ layout: default
         {{ content }}
         </div>
     </article>
+    <script>
+        // Lazy-load post images. Keep the first image eager so it shows at once.
+        (function() {
+            var images = document.querySelectorAll('.post img');
+            for (var i = 0; i < images.length; i++) {
+                if (i > 0) {
+                    images[i].setAttribute('loading', 'lazy');
+                }
+                images[i].setAttribute('decoding', 'async');
+            }
+        })();
+    </script>
