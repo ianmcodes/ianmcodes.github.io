@@ -11,13 +11,13 @@ My personal branding sucked. My banner was just a picture of me at a conference 
 
 The problem is that I'm not an artist or designer, I'm an engineer. I could hire a professional to create some assets for me. But that would cost money, and my personal blog and social media don't generate any money. I just wouldn't make any sense for me to spend a lot of money on something that isn't going to make any money.
 
-[![Old Banner](/assets/images/banner_old.jpg)](/assets/images/banner_old.jpg)
+[![Old Banner](/assets/images/banner_old.webp)](/assets/images/banner_old.jpg)
 
 # Computer, Make It For Me
 
 Enter the power of AI image generation (specifically ChatGPT in my case). In just a few prompts I was able to get a brand new cool, modern logo and banner I could use for my website and LinkedIn! And here are the exact prompts I used!
 
-[![Brand Board](/assets/images/ChatGPT%20Image%20Mar%201,%202026,%2011_17_57%20PM.png)](/assets/images/ChatGPT%20Image%20Mar%201,%202026,%2011_17_57%20PM.png)
+[![Brand Board](/assets/images/brand_board.webp)](/assets/images/ChatGPT%20Image%20Mar%201,%202026,%2011_17_57%20PM.png)
 
 ## Getting Started
 
@@ -51,13 +51,13 @@ The next thing to do was to try to get the AI to extract the banner and a logo f
 
 And I was pleasantly surprised to see that it did!
 
-[![New Banner](/assets/images/banner_2026.png)](/assets/images/banner_2026.png)
+[![New Banner](/assets/images/banner_2026.webp)](/assets/images/banner_2026.png)
 
 Then I wanted to extract one of the icons
 
 >Please generate a PNG of the pure circuit icon, that can be uploaded to LinkedIn 
 
-[![Full Color Logo](/assets/images/logo_2026_color.png)](/assets/images/logo_2026_color.png)
+[![Full Color Logo](/assets/images/logo_2026_color.webp)](/assets/images/logo_2026_color.png)
 
 One note about the icon: I should have asked it to generate it with a transparent background. I ended up using GIMP to remove the background, because I ran out of tokens and didn't want to wait or pay for plus. 
 
@@ -65,7 +65,7 @@ I also had it generate a version without the gradient:
 
 >Good, now generate a version without the gradient. Just black lines 
 
-[![BW Logo](/assets/images/logo_2026_bw.png)](/assets/images/logo_2026_bw.png)
+[![BW Logo](/assets/images/logo_2026_bw.webp)](/assets/images/logo_2026_bw.png)
 
 Then I also had it generate CSS so I could replicate the colors and gradient on my website. It was even able to generate a pure CSS animation of the gradient that I applied to the navigation bar on my site. 
 
@@ -81,7 +81,7 @@ Also, some time later after updating my site and LinkedIn, I decided I wanted to
 
 >Can you generate a png of the IM monogram icon, with a transparent background?
 
-[![Monogram](/assets/images/logo_post/Monogram.png)](/assets/images/logo_post/Monogram.png)
+[![Monogram](/assets/images/logo_post/Monogram.webp)](/assets/images/logo_post/Monogram.png)
 
 You may notice that it looks similar to, but not exactly what it generated before. This is likely that the way the image generation model works is non deterministic. Even if you pick up the same session, or branch the conversation from when you first generated the sample image, the sate of the image generator is not preserved.
 
